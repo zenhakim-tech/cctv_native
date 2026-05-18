@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CCTV Native</string>
+    <string name="app_tagline">Monitor dan stream kamera dalam jaringan lokal</string>
+    <string name="start_record">Mulai Rekam</string>
+    <string name="stop_record">Stop Rekam</string>
+    <string name="mode_host">Host Mode</string>
+    <string name="mode_viewer">Viewer Mode</string>
+    <string name="host_description">Bagikan kamera perangkat ini ke jaringan lokal</string>
+    <string name="viewer_description">Pantau kamera host di jaringan Wi-Fi yang sama</string>
+    <string name="btn_scan">Scan</string>
+    <string name="btn_connect">Hubungkan</string>
+    <string name="btn_disconnect">Putuskan</string>
+    <string name="btn_camera_on">Kamera On</string>
+    <string name="btn_camera_off">Kamera Off</string>
+    <string name="hint_host_ip">Alamat IP Host</string>
+    <string name="hint_port">Port (default 8080)</string>
+    <string name="hint_token">Token Host</string>
+    <string name="status_waiting">Menunggu koneksi...</string>
+    <string name="status_live">LIVE</string>
+    <string name="label_ip">IP Address</string>
+    <string name="label_token">Token</string>
+    <string name="same_wifi_note">Pastikan kedua perangkat terhubung ke Wi-Fi yang sama</string>
+    <string name="no_stream_hint">Belum terhubung ke host</string>
+    <string name="copied">disalin ke clipboard</string>
+    <string name="choose_mode">Pilih mode untuk memulai</string>
+    <string name="viewer_scanning">Mencari host di jaringan...</string>
+    <string name="viewer_no_host">Tidak ada host ditemukan</string>
+    <string name="viewer_host_found">Host ditemukan</string>
+    <!-- Network mode -->
+    <string name="network_mode_label">Mode Jaringan</string>
+    <string name="network_wifi">WiFi Lokal</string>
+    <string name="network_online">Server Online</string>
+    <string name="hint_relay_url">URL Server Relay</string>
+    <string name="relay_url_placeholder">https://your-relay.railway.app</string>
+    <string name="network_note_online">Stream melalui internet — masukkan URL relay server</string>
+    <string name="relay_url_empty">Masukkan URL relay server terlebih dahulu</string>
+    <string name="share_info">Info koneksi disalin</string>
+    <string name="label_relay_server">Relay Server</string>
+</resources>

@@ -1,0 +1,12 @@
+{
+  "name": "cctv-native-relay",
+  "version": "1.0.0",
+  "description": "CCTV Native relay server — deploy di Railway.app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

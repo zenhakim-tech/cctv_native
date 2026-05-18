@@ -1,0 +1,16 @@
+# Konfigurasi IDE dan Lokal
+.idea/
+local.properties
+
+# Gradle dan Build Folder
+.gradle/
+build/
+app/build/
+gradle-8.4/
+
+# File mentahan dan APK
+*.zip
+*.apk
+
+# Relay Server (Node.js)
+relay-server/node_modules/
